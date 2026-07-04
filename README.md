@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yogesh 👋
 
-<!--
-**yogeshsunewad/yogeshsunewad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 WordPress Developer
+🎓 BCA Graduate
+🎨 Canva Designer
+📈 Digital Marketer
 
-Here are some ideas to get you started:
+## Skills
+- WordPress
+- Elementor
+- WooCommerce
+- HTML
+- CSS
+- SEO
+- Digital Marketing
+- Canva
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🌐 Millson.in
+🌐 Personal Portfolio Website (In Progress)
+
+📫 Email: sunewady@gmail.com
